@@ -112,3 +112,23 @@ Conclusiones (provisionales, C y ,99 con pocas horas):
 - Regla: gancho ≤ 7 palabras, concreto, que se entienda sin contexto; la explicación va después.
 - El tiempo medio de B (14,8 s) es menor que el de gratis (22,4 s): el cuerpo de «toca» retiene menos que el de gratis → revisar el cuerpo (el estudio sin números engancha menos que «el gratis arrasó»).
 - Los números concretos en el cuerpo (61 $ vs 29 $, 270 %, 63 %) siguen siendo un buen pico; preferir estudios con un dato claro.
+
+## 30 nov 2026 — Revisión semanal (tanda 26-28 nov, motor s7 sin avatar, 3/día)
+| Día | Hora | Reel | Visto | Salta | T. medio | Guard. | Env. | Likes |
+|---|---|---|---|---|---|---|---|---|
+| jue 26 | 15:30 | Quedan solo 2 | 194 | 50 % | 6,7 s | 0 | 0 | 2 |
+| jue 26 | 19:30 | Mercadona | 190 | 43 % | 10,3 s | 0 | 0 | 4 |
+| jue 26 | 21:30 | Contestar rápido (negocio) | 162 | 55 % | 6,8 s | 0 | 0 | 3 |
+| vie 27 | 15:30 | Casilla marcada | 1.317 | 39 % | 12,0 s | 3 | 0 | 45 |
+| vie 27 | 19:30 | Música súper | 141 | 45 % | 12,4 s | 0 | 0 | 1 |
+| vie 27 | 21:30 | Reseñas (negocio) | 134 | **71 %** | 4,7 s | 0 | 0 | 2 |
+| sáb 28 | 15:30 | Mueble | 1.310 | 36 % | 10,9 s | 5 | **3** | **74** |
+| sáb 28 | 19:30 | Restaurante lleno | 1.402 | 35 % | 17,0 s | 3 | 0 | 37 |
+| sáb 28 | 21:30 | Mediano (CTA negocio) | **1.496** | 38 % | 13,5 s | **7** | 0 | 49 |
+Conclusiones:
+- DESCARTADO "sin avatar baja": casilla, mueble, restaurante y mediano (mismo motor sin avatar) pasan de 1.300.
+- DESCARTADO "3 al día canibaliza": el sábado los 3 superaron 1.300.
+- COMPROBADO (ya 6 casos): gancho dirigido al dueño de negocio se salta (rápido 55 %, reseñas 71 %). Mediano funcionó a las 21:30 porque el gancho es del consumidor ("Pides el mediano") y lo de negocio va solo en el CTA → fórmula para la franja de negocios.
+- Los resultados son bimodales (~150-200 o ~1.300-1.500): o Instagram lo empuja a no seguidores o no. Los que pasan: gancho sobre una elección propia y cotidiana del que mira (tu mueble, a qué restaurante entras, qué tamaño pides, la casilla que no quitas).
+- Guardados al alza (mediano 7, mueble 5): primer movimiento real. Mueble: 3 envíos y 74 likes, el más compartible (objeto/persona concreta: "quien guarda ese mueble cojo").
+- Gancho corto no basta: «Quedan solo 2…» (corto) falló; Restaurante (dos frases) funcionó.
