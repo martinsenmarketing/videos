@@ -132,3 +132,18 @@ Conclusiones:
 - Los resultados son bimodales (~150-200 o ~1.300-1.500): o Instagram lo empuja a no seguidores o no. Los que pasan: gancho sobre una elección propia y cotidiana del que mira (tu mueble, a qué restaurante entras, qué tamaño pides, la casilla que no quitas).
 - Guardados al alza (mediano 7, mueble 5): primer movimiento real. Mueble: 3 envíos y 74 likes, el más compartible (objeto/persona concreta: "quien guarda ese mueble cojo").
 - Gancho corto no basta: «Quedan solo 2…» (corto) falló; Restaurante (dos frases) funcionó.
+
+## Revisión viernes 4 dic 2026 (formato historia Paula Pica vs anterior)
+| Vídeo | Vistas | Tiempo medio | % visto | Salto |
+|---|---|---|---|---|
+| Lotería (85 s) | 1.377 | 28,0 s | 33 % | 27,8 % |
+| Segunda mano (48 s) | 1.316 | 19,7 s | 41 % | 32,8 % |
+| Toalla (51 s) | 1.355 | 22,2 s | 44 % | 32,3 % |
+| Gimnasio (49,6 s, x1,1 sin pausas) | 1.571 | 20,4 s | 41 % | 28,9 % |
+| Entradas (45,6 s, x1,1) | 282 (1 día) | 17,6 s | 39 % | 38,1 % |
+| Cerrajero (44 s, x1,1) | 1.550 | 22,8 s | 52 % | 30,8 % |
+Formato anterior (26 nov-1 dic): 1.270-1.514 vistas, 11-17 s de media, salto 35-47 %.
+- Conclusión: el formato historia dobla el tiempo de visionado (11-13 s → 20-28 s) y baja el salto unos 10 puntos.
+- Las vistas siguen en el techo de ~1.300-1.550: el cuello de botella ya no es la retención sino los compartidos (0-3 por vídeo).
+- Versión rápida (sin pausas, x1,1): el cerrajero tiene el % visto más alto (52 %). Aún pocas muestras.
+- Ojo: la música lenta (Milliman) ya salió el 27 nov; se repite en "super" (5 dic).
