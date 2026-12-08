@@ -147,3 +147,18 @@ Formato anterior (26 nov-1 dic): 1.270-1.514 vistas, 11-17 s de media, salto 35-
 - Las vistas siguen en el techo de ~1.300-1.550: el cuello de botella ya no es la retención sino los compartidos (0-3 por vídeo).
 - Versión rápida (sin pausas, x1,1): el cerrajero tiene el % visto más alto (52 %). Aún pocas muestras.
 - Ojo: la música lenta (Milliman) ya salió el 27 nov; se repite en "super" (5 dic).
+
+## 8 dic 2026 — FORMATO FIJO (bloqueado hasta la revisión del 7 mar 2027)
+Decidido con Nahuel: el formato no se cambia por gusto ni por referencias nuevas. Solo se mejora con datos, una variable cada vez.
+- Frecuencia: 1 reel al día de lunes a sábado, 15:30. Domingo, descanso. (Encaja con el plan de 90 días: los reels son apoyo.)
+- Guion: historia con personaje (Paula Pica). Es lo único que ha movido los datos (tiempo medio 11-13 s → 20-28 s, salto ~30 %).
+  - Gancho ≤ 7 palabras sobre una elección cotidiana y propia del que mira (qué pides, qué tocas, qué casilla no quitas) + objeto visible en el fotograma 0.
+  - 40-50 s, una frase por línea, dato real con fuente antes del segundo 15.
+  - El negocio solo aparece en el CTA final (fórmula "mediano"), nunca en el gancho.
+  - CTA: "envíaselo a alguien que…" + palabra clave para comentar, solo al final.
+- Visual: estilo @resultaaquee (plano nuevo cada 1-2 s, decorados completos, primeros planos, subtítulos de 1-2 palabras centrados), fotograma 0 lleno.
+- Voz: Nahuel en CapCut, sin pausas, x1,1. Whoosh cada 3 cortes. Música de fondo suave por fase.
+- Portada: color fijo amarillo #FFD166, 1-4 palabras gigantes, centrado.
+- Métrica que manda: COMPARTIDOS (es el cuello de botella). Después, salto < 30 % y % visto > 45 %.
+- Cómo se cambia algo: en la revisión del domingo, con al menos 6 reels de datos, se elige UNA variable (gancho, tema o CTA) y se prueba 2 semanas. Visual, voz y estructura no se tocan hasta el 7 mar.
+- Estilo "plan en pasos" (@lahojadeldinero, elegido el 7 dic): sin datos todavía. Queda en la lista "Después"; si en marzo los compartidos siguen en 0-3, es la primera prueba.
